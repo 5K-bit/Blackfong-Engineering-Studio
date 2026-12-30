@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackfong Engineering Studio</title>
+<meta name="claude:search" content="A one-page studio website for Blackfong Engineering Studio, an independent software studio that builds local-first tools. Visitors browse the studio's builds, from the O.B.E.O.S. environment to security, recovery and benchmarking tools, each linking to its code. Dark navy page with a grid texture, a teal accent and a nine-square mark where each square is one build. Also a portfolio or product showcase site.">
+<meta name="description" content="Blackfong Engineering Studio builds local-first software: tools that run on your own machine, with no account, no server and no telemetry. Every tool ships with recorded evidence, tests and its limits.">
+<meta property="og:title" content="Blackfong Engineering Studio">
+<meta property="og:description" content="Local-first tools. Evidence included.">
+<meta property="og:image" content="assets/studio-banner.svg">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c1220;--band:#111a2c;--line:#283345;--ink:#f3f5fa;--soft:#c5cddb;--mute:#99a7bc;--acc:#79e0cd;--warm:#ff9f1c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M32 0H0V32' fill='none' stroke='%23ffffff' stroke-opacity='.035'/%3E%3C/svg%3E");color:var(--soft);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;color:var(--ink);margin:0;line-height:1.05}
+h1{font-size:clamp(40px,7vw,76px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:700;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{position:sticky;top:0;z-index:5;background:rgba(12,18,32,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:700 17px "Inter Tight",sans-serif}
+.brand img{width:32px;height:32px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--soft);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+nav a:hover{color:var(--ink);background:var(--band)}
+@media(max-width:720px){nav a:not(.gh){display:none}}
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(56px,8vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero .sub{font-size:clamp(20px,2.4vw,25px);color:var(--ink);margin:14px 0 22px;font-weight:500}
+.hero .lede{font-size:17px;max-width:34em;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#0c1220}
+.btn:hover{border-color:var(--acc)}
+.grid9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);aspect-ratio:1;max-width:540px;width:100%;justify-self:center}
+.sq{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(10px,1.6vw,16px);border:3px solid var(--c);border-radius:16px;text-decoration:none;color:var(--ink);background:rgba(12,18,32,.6);transition:transform .15s,background .15s}
+.sq:hover{transform:translateY(-3px);background:color-mix(in srgb,var(--c) 14%,var(--bg))}
+.sq b{font:700 clamp(13px,1.7vw,17px)/1.15 "Inter Tight",sans-serif}
+.sq span{font-size:clamp(11px,1.2vw,13px);color:var(--mute);margin-top:2px}
+.sq.core{background:var(--acc);color:#0c1220}
+.sq.core span{color:#1d3a3c}
+.band{background:var(--band);border-block:1px solid var(--line)}
+section{padding:clamp(56px,8vw,96px) 0}
+.kicker{color:var(--acc);font-weight:600;margin-bottom:12px}
+.intro{max-width:44em;margin-top:16px;font-size:17px}
+.sys{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:900px){.sys{grid-template-columns:minmax(0,1fr)}}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:600px){.trio{grid-template-columns:minmax(0,1fr)}}
+.trio div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.trio b{display:block;color:var(--acc);font:700 18px "Inter Tight",sans-serif;margin-bottom:4px}
+.parts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.parts li{display:grid;grid-template-columns:10em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.parts li b{color:var(--ink);font-weight:600}
+@media(max-width:480px){.parts li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.stage{display:inline-block;margin-top:22px;padding:8px 14px;border-radius:999px;border:1px solid var(--acc);color:var(--acc);font-weight:600;font-size:14px}
+.groups{display:grid;gap:44px;margin-top:40px}
+.group h3{color:var(--mute);font-size:15px;font-weight:600;font-family:Inter,sans-serif;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--band);scroll-margin-top:84px}
+.card:target{border-color:var(--c)}
+.card .top{display:flex;align-items:center;gap:12px}
+.card i{flex:none;width:18px;height:18px;border:3px solid var(--c);border-radius:5px}
+.card p{flex:1}
+.card .facts{display:flex;flex-wrap:wrap;gap:6px}
+.card .facts span{font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.card .links{display:flex;flex-wrap:wrap;gap:16px;font-weight:600;font-size:15px}
+.card .links a{text-decoration:none;padding:6px 0}
+.card .links a:hover{text-decoration:underline}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:40px;padding:clamp(22px,4vw,40px);border:3px solid #a78bfa;border-radius:20px;background:color-mix(in srgb,#a78bfa 7%,var(--bg))}
+@media(max-width:800px){.feature{grid-template-columns:minmax(0,1fr)}}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.big div{border-radius:14px;padding:18px;background:var(--bg);border:1px solid var(--line)}
+.big b{display:block;font:800 clamp(40px,5vw,56px)/1 "Inter Tight",sans-serif;color:#a78bfa}
+.term{grid-column:1/-1;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--soft);overflow-x:auto;white-space:pre}
+.term em{color:#a78bfa;font-style:normal}
+.dev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+@media(max-width:700px){.dev{grid-template-columns:minmax(0,1fr)}}
+.dev div{padding:22px;border:1px dashed var(--line);border-radius:14px}
+.dev h3{margin-bottom:8px}
+.dev small{display:block;margin-top:10px;color:var(--warm);font-weight:600;font-size:14px}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:1000px){.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rules{grid-template-columns:minmax(0,1fr)}}
+.rules div{padding-top:18px;border-top:3px solid var(--acc)}
+.rules h3{margin-bottom:8px}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.stack span{padding:8px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--ink);font-size:15px}
+.who{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+@media(max-width:800px){.who{grid-template-columns:minmax(0,1fr)}}
+.who .card{background:var(--bg)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer a{color:var(--soft)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/mark.svg" alt="">Blackfong Engineering Studio</a>
+  <nav aria-label="Sections"><a href="#system">O.B.E.O.S.</a><a href="#tools">Tools</a><a href="#how">How we build</a><a href="#studio">Studio</a><a class="gh" href="https://github.com/5K-bit">GitHub</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kicker">Independent software studio</p>
+    <h1>Blackfong Engineering Studio</h1>
+    <p class="sub">Local-first tools. Evidence included.</p>
+    <p class="lede">We build software that runs on your own machine, with no account, no server and no telemetry. Every tool ships with a demonstration recorded from a real run, its tests, and a plain list of what it can't do.</p>
+    <div class="ctas"><a class="btn main" href="#tools">See the builds</a><a class="btn" href="https://github.com/5K-bit">Code on GitHub</a></div>
+  </div>
+  <div class="grid9" id="grid9" aria-label="The studio's builds"></div>
+</div></section>
+
+<section class="band" id="system"><div class="wrap sys">
+  <div>
+    <p class="kicker">The system at the centre</p>
+    <h2>O.B.E.O.S.</h2>
+    <p class="intro">The Official Blackfong Environment Operating System is an offline-first intelligence environment built around one governing spine, one shared memory system and several operator surfaces. Events describe what happened, context describes what is happening, and the D.A.I.S.E. assistant decides what it means.</p>
+    <div class="trio"><div><b>Govern</b>Blackfong spine, policy and memory</div><div><b>Interact</b>D.A.I.S.E. and the native Workspace</div><div><b>Inspect</b>Thoughtglass and Memory Chamber</div></div>
+    <span class="stage">Stage: release candidate, gated</span>
+  </div>
+  <ul class="parts" id="parts"></ul>
+</div></section>
+
+<section id="tools"><div class="wrap">
+  <p class="kicker">Engineering tools</p>
+  <h2>Small tools that each do one job</h2>
+  <p class="intro">Single-purpose tools from the O.B.E.O.S. projects. Each works on its own, and each is pre-release, with CI running on every push and pull request.</p>
+  <div class="feature" id="copycat" style="--c:#a78bfa">
+    <div>
+      <p class="kicker" style="color:#a78bfa">Featured build</p>
+      <h2>Copycat</h2>
+      <p class="intro">A real Kali Linux shell in Docker, with an isolated target machine on its own network. Break things for real, get graded on the fix, and reset to a clean machine in one command.</p>
+      <div class="ctas"><a class="btn" href="https://github.com/5K-bit/Copycat">View Copycat on GitHub</a></div>
+    </div>
+    <div class="big">
+      <div><b>40</b>guided labs with steps, a self-check and a challenge</div>
+      <div><b>12</b>labs graded out of 100 by copycat-check</div>
+      <div class="term"><em>$</em> copycat-setup 06           # break permissions
+<em>$</em> copycat-check 06           # score your fix
+<em>$</em> copycat-trouble start random
+<em>$</em> copycat-trouble check</div>
+    </div>
+  </div>
+  <div class="groups" id="groups"></div>
+</div></section>
+
+<section class="band" id="dev"><div class="wrap">
+  <p class="kicker">In development</p>
+  <h2>Coming next from the studio</h2>
+  <div class="dev">
+    <div><h3>EarthGlass</h3><p>Geospatial visualization: a live view of the world built for clear, readable maps.</p><small>Private development</small></div>
+    <div><h3>Sentinel</h3><p>A local-first security lab on Kali Linux and Docker, for recon, assessment and evidence collection against lab targets.</p><small>Private development</small></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <p class="kicker">How we build</p>
+  <h2>Proof before promises</h2>
+  <div class="rules" id="rules"></div>
+  <div class="stack" id="stack"></div>
+</div></section>
+
+<section class="band" id="studio"><div class="wrap who">
+  <div>
+    <p class="kicker">Behind the studio</p>
+    <h2>Run by Louis Boddie (5K)</h2>
+    <p class="intro">Blackfong Engineering Studio is one engineer building in the open from the New York area. The personal portfolio and write-ups live separately, and every build here links to its own code.</p>
+    <div class="ctas"><a class="btn main" href="https://5dossier.netlify.app">Read the portfolio</a><a class="btn" href="https://github.com/5K-bit">Follow on GitHub</a></div>
+  </div>
+  <div class="card" style="--c:var(--acc)">
+    <div class="top"><i></i><h3>Open to work</h3></div>
+    <p>Looking for IT support, desktop support, security systems support and junior software engineer roles in the NYC area.</p>
+    <div class="links"><a href="https://5dossier.netlify.app">Portfolio and resume</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Blackfong Engineering Studio · Local systems. Clear purpose.</span>
+  <span><a href="https://github.com/5K-bit/Blackfong-Engineering-Studio">Studio on GitHub</a></span>
+</div></footer>
+
+<script>
+{
+const gh = n => 'https://github.com/5K-bit/' + n;
+const tools = [
+  {g:'Security and investigation', id:'casefile', n:'Casefile', c:'#79e0cd', role:'Investigation', d:'Turns Nmap scans and logs into an investigation: findings tied to the exact evidence, with the unknowns written down, and a report anyone can check.', f:['Python','No runtime deps'], r:'Casefile'},
+  {g:'Security and investigation', id:'packetstory', n:'PacketStory', c:'#ff9f1c', role:'Packet capture', d:'Reads a pcap or pcapng capture and writes what happened in plain sentences, each citing the packets it rests on.', f:['pcap and pcapng','Python'], r:'PacketStory'},
+  {g:'Operations and recovery', id:'blackbox', n:'Blackbox', c:'#3ddc97', role:'Flight recorder', d:'A tamper-evident timeline for one machine: config changes, service failures and resource spikes, with incident reports.', f:['Python 3.11+','No telemetry'], r:'blackbox'},
+  {g:'Operations and recovery', id:'restorepoint', n:'RestorePoint', c:'#ff7a59', role:'Snapshots', d:'Deduplicated, hash-verified folder snapshots with restore drills and safe pruning.', f:['Hash-verified','Restore drills'], r:'RestorePoint'},
+  {g:'Operations and recovery', id:'dockyard', n:'Dockyard', c:'#f472b6', role:'Offline installs', d:'Packs a Docker Compose app and its images into one verified file and installs it on another machine with no internet.', f:['Docker Compose','Air-gapped'], r:'Dockyard'},
+  {g:'Engineering assurance', id:'proofboard', n:'ProofBoard', c:'#60a5fa', role:'Evidence', d:'Ties claims about a project to sealed evidence you can re-check, and flags when that evidence changes or goes stale.', f:['Sealed evidence','Case studies'], r:'ProofBoard'},
+  {g:'Engineering assurance', id:'benchforge', n:'BenchForge', c:'#2dd4bf', role:'Benchmarks', d:'Benchmarks commands, Python functions and local Ollama models, with significance tests that separate regressions from noise.', f:['Ollama','Statistics'], r:'BenchForge'},
+  {g:'Apps', id:'shiftledger', n:'ShiftLedger', c:'#ffd166', role:'Shift ledger', d:'An offline-first shift and pay ledger with weekly overtime and estimated pay in integer cents. Runs entirely in your browser.', f:['PWA','Offline'], r:'ShiftLedger', demo:'https://5k-bit.github.io/ShiftLedger/'}
+];
+const grid = [tools[0], tools[1], {n:'Copycat', c:'#a78bfa', role:'Linux labs', id:'copycat'}, tools[2], {n:'O.B.E.O.S.', role:'The system', id:'system', core:1}, tools[3], tools[4], tools[5], tools[6]];
+document.getElementById('grid9').innerHTML = grid.map(t =>
+  `<a class="sq${t.core ? ' core' : ''}" href="#${t.id}" style="--c:${t.c || 'var(--acc)'}"><b>${t.n}</b><span>${t.role}</span></a>`).join('');
+
+const groups = [...new Set(tools.map(t => t.g))];
+document.getElementById('groups').innerHTML = groups.map(g => `<div class="group"><h3>${g}</h3><div class="cards">${
+  tools.filter(t => t.g === g).map(t => `<article class="card" id="${t.id}" style="--c:${t.c}">
+    <div class="top"><i></i><h3>${t.n}</h3></div>
+    <p>${t.d}</p>
+    <div class="facts">${t.f.map(x => `<span>${x}</span>`).join('')}<span>Pre-release</span></div>
+    <div class="links"><a href="${gh(t.r)}">Code and docs</a>${t.demo ? `<a href="${t.demo}">Live demo</a>` : ''}</div>
+  </article>`).join('')}</div></div>`).join('');
+
+const parts = [
+  ['Blackfong', 'The governing spine: policy, contracts and the one shared memory system.'],
+  ['D.A.I.S.E.', 'The visible assistant, working from events and context.'],
+  ['Workspace', 'Blackfong Workspace, the native operator shell.'],
+  ['Thoughtglass', 'The live cognition surface, with a browser HUD for remote access.'],
+  ['Memory Chamber', 'The deep graph and archive workbench.'],
+  ['Earth', 'An optional spatial surface, started on demand.']
+];
+document.getElementById('parts').innerHTML = parts.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('') +
+  `<li><b>Source</b><span><a href="${gh('O.B.E.O.S')}">O.B.E.O.S. on GitHub</a></span></li>`;
+
+const rules = [
+  ['Local first', 'The Python tools have no runtime dependencies and make no network calls unless you configure one.'],
+  ['Evidence over claims', 'Demonstrations come from real runs on synthetic lab data, and the transcripts are checked into each repo.'],
+  ['Limits up front', 'Every tool README has a Limitations section right next to its quick start.'],
+  ['CI on every tool', 'Tests run on every push to main and every pull request, and each README shows the current state.']
+];
+document.getElementById('rules').innerHTML = rules.map(([a, b]) => `<div><h3>${a}</h3><p>${b}</p></div>`).join('');
+document.getElementById('stack').innerHTML = ['Python', 'TypeScript', 'Docker', 'Kali Linux', 'SQLite', 'GitHub Actions'].map(s => `<span>${s}</span>`).join('');
+}
+</script>
+</body>
+</html>
